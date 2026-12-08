@@ -1,0 +1,6 @@
+file,rows,year_min,year_max,state_count,missing_cells
+FactTopTransactions.csv,5920,2018,2022,36,0
+FactUsersByDistrict.csv,14640,2018,2022,36,0
+FactTransactionsByDistrict.csv,14636,2018,2022,36,0
+FactTransactionsByType.csv,3594,2018,2022,36,0
+FactUsersByBrand.csv,6732,2018,2022,36,0
